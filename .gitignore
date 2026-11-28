@@ -1,0 +1,8 @@
+# Dataset files are hosted on Kaggle, not in this repo
+*.zip
+Train/
+Valid/
+Test/
+__pycache__/
+*.pyc
+.kaggle/
