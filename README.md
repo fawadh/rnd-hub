@@ -30,30 +30,33 @@ In the paper, ResNet50 and ResNet152 both reached **90% accuracy** on this datas
 
 ## Dataset splits — as published, unchanged
 
-| Split | Files | Images (verified) |
+| Split | Kaggle folder | Images (verified) |
 |---|---|---:|
-| Train | `Train.zip` (4.9 GB) | 114,846 |
-| Valid | `Valid.zip` (263 MB) | 6,327 |
-| Test | `Test.zip` (281 MB) | 6,327 |
+| Train | `Train/` | 114,846 |
+| Valid | `Valid/` | 6,327 |
+| Test | `Test/` | 6,327 |
 | **Total** | | **127,500** |
 
-Verified from the zips: Valid and Test each contain 6,327 JPG images across all 94 classes, with the same per-class counts in both splits (for example Suzuki Mehran 935, Wagon Minibus 588, Bus 447; smallest classes 16). The full per-class table is in [`classes.md`](classes.md).
+Verified from the original zips before upload: Valid and Test each contain 6,327 JPG images across all 94 classes, with the same per-class counts in both splits (for example Suzuki Mehran 935, Wagon Minibus 588, Bus 447; smallest classes 16). The full per-class table is in [`classes.md`](classes.md).
 
-Structure after unzipping:
+Kaggle unpacks zip archives while processing a dataset, so the three original zips (Train.zip 4.9 GB, Valid.zip 263 MB, Test.zip 281 MB) arrive on Kaggle as folders of images — the images themselves are unchanged, there are just no zip files to download. Each split folder contains one nested folder of the same name, holding the 94 class folders:
 
 ```
 Train/
-  Suzuki_Mehran/
-    img1.jpg
-    ...
-  Toyota_Corolla_11/
-    ...
+  Train/
+    Suzuki_Mehran/
+      img1.jpg
+      ...
+    Toyota_Corolla_11/
+      ...
 Valid/
-  Suzuki_Mehran/
-    ...
+  Valid/
+    Suzuki_Mehran/
+      ...
 Test/
-  Suzuki_Mehran/
-    ...
+  Test/
+    Suzuki_Mehran/
+      ...
 ```
 
 The dataset is used exactly as supplied — Train / Valid / Test as above, no re-splitting.
@@ -97,7 +100,7 @@ transform = transforms.Compose([
     transforms.ToTensor(),
 ])
 
-train = datasets.ImageFolder("Train", transform=transform)
+train = datasets.ImageFolder("Train/Train", transform=transform)
 loader = DataLoader(train, batch_size=32, shuffle=True)
 print(len(train), train.classes[:5])
 ```

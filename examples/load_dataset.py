@@ -3,10 +3,11 @@
 Download first from Kaggle, e.g.:
     kaggle datasets download -d fhsabf/pakistani-cars-dataset --unzip
 
-Expected layout after unzipping:
-    Train/<Class>/imgN.jpg
-    Valid/<Class>/imgN.jpg
-    Test/<Class>/imgN.jpg
+Expected layout after download (Kaggle unpacks the original zips, so each
+split has a nested folder of the same name):
+    Train/Train/<Class>/imgN.jpg
+    Valid/Valid/<Class>/imgN.jpg
+    Test/Test/<Class>/imgN.jpg
 """
 
 from pathlib import Path
@@ -23,9 +24,9 @@ def get_loaders(data_root=".", batch_size=32, image_size=224, num_workers=4):
         transforms.ToTensor(),
     ])
 
-    train = datasets.ImageFolder(root / "Train", transform=transform)
-    valid = datasets.ImageFolder(root / "Valid", transform=transform)
-    test = datasets.ImageFolder(root / "Test", transform=transform)
+    train = datasets.ImageFolder(root / "Train" / "Train", transform=transform)
+    valid = datasets.ImageFolder(root / "Valid" / "Valid", transform=transform)
+    test = datasets.ImageFolder(root / "Test" / "Test", transform=transform)
 
     print(f"Train: {len(train)} images, {len(train.classes)} classes")
     print(f"Valid: {len(valid)} images")
