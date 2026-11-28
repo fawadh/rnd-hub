@@ -1,6 +1,6 @@
 # Pakistani Cars Dataset
 
-**Vehicle make and model recognition — 129,000 images, 94 classes**
+**Vehicle make and model recognition — 127,500 images, 94 classes**
 
 [![Kaggle](https://img.shields.io/badge/Kaggle-Download%20dataset-blue)](https://www.kaggle.com/datasets/fhsabf/pakistani-cars-dataset)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
@@ -14,7 +14,7 @@ This repository is the home page for the **Pakistani Cars** dataset. The dataset
 
 The Pakistani Cars dataset was created for view-independent vehicle make and model recognition, including cars seen in Pakistani traffic. Images were collected from internet listings and Pakistani overhead traffic videos at different locations, then cleaned and cropped.
 
-- **129,000 images** (as reported in the paper)
+- **127,500 images** (verified from the zips; the paper reports 129,000)
 - **94 classes**, labelled by make, model and generation — for example `Honda_City_5` is the Honda City, 5th generation
 - **View-independent, low resolution**
 - Includes **occluded images, partial views and overhead camera views under low illumination**
@@ -32,10 +32,10 @@ In the paper, ResNet50 and ResNet152 both reached **90% accuracy** on this datas
 
 | Split | Files | Images (verified) |
 |---|---|---:|
-| Train | `Train.zip` (4.9 GB) | ~116,346 — verification in progress, see note below |
+| Train | `Train.zip` (4.9 GB) | 114,846 |
 | Valid | `Valid.zip` (263 MB) | 6,327 |
 | Test | `Test.zip` (281 MB) | 6,327 |
-| **Total** | | **129,000** (paper) |
+| **Total** | | **127,500** |
 
 Verified from the zips: Valid and Test each contain 6,327 JPG images across all 94 classes, with the same per-class counts in both splits (for example Suzuki Mehran 935, Wagon Minibus 588, Bus 447; smallest classes 16). The full per-class table is in [`classes.md`](classes.md).
 
@@ -57,6 +57,8 @@ Test/
 ```
 
 The dataset is used exactly as supplied — Train / Valid / Test as above, no re-splitting.
+
+Note: the paper reports 129,000 images; the zips as supplied contain 127,500 (114,846 Train + 6,327 Valid + 6,327 Test).
 
 ## Download
 

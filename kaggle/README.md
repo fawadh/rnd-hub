@@ -1,6 +1,6 @@
 # Pakistani Cars Dataset
 
-129,000 images, 94 classes, for view-independent vehicle make and model recognition in Pakistani traffic.
+127,500 images, 94 classes, for view-independent vehicle make and model recognition in Pakistani traffic.
 
 ## About
 
@@ -12,11 +12,11 @@ Images collected from internet listings and Pakistani overhead traffic videos, c
 
 ## Splits
 
-- `Train.zip` (4.9 GB)
+- `Train.zip` (4.9 GB) — 114,846 images, 94 classes
 - `Valid.zip` (263 MB) — 6,327 images, 94 classes
 - `Test.zip` (281 MB) — 6,327 images, 94 classes
 
-Total: 129,000 images (as reported in the paper).
+Total: 127,500 images verified (114,846 Train + 6,327 Valid + 6,327 Test; the paper reports 129,000).
 
 Full documentation, class list and example code are on GitHub: https://github.com/fawadh/rnd-hub
 

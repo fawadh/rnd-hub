@@ -1,104 +1,104 @@
 # Classes — 94 classes
 
-Verified from `Valid.zip` and `Test.zip` (6,327 images each). Train counts will be added once `Train.zip` verification finishes; the paper reports 129,000 images in total.
+Verified from the downloaded zips. Structure: `Train/<Class>/imgN.jpg`, `Valid/<Class>/imgN.jpg`, `Test/<Class>/imgN.jpg`
 
-| Class | Valid | Test |
-|---|---:|---:|
-| 2-Axel_Truck | 173 | 173 |
-| 3-Axel_Truck | 238 | 238 |
-| Articulated_Truck | 52 | 52 |
-| Audi | 17 | 17 |
-| BMW | 17 | 17 |
-| Bicycle | 17 | 17 |
-| Bike | 294 | 294 |
-| Bike-Heavy | 20 | 20 |
-| Bus | 447 | 447 |
-| Coaster_Bus | 78 | 78 |
-| DFSK_Glory | 16 | 16 |
-| Daewoo_Racer | 22 | 22 |
-| Daihatsu_Charade | 51 | 51 |
-| Daihatsu_Cuore | 36 | 36 |
-| Daihatsu_Hijet | 16 | 16 |
-| Daihatsu_Mira | 37 | 37 |
-| Daihatsu_Move | 16 | 16 |
-| Donkey_Cart | 17 | 17 |
-| FAW_V2 | 18 | 18 |
-| Honda_Accord | 39 | 39 |
-| Honda_BR-V_5 | 29 | 29 |
-| Honda_CR-V | 17 | 17 |
-| Honda_City_3 | 45 | 45 |
-| Honda_City_4 | 28 | 28 |
-| Honda_City_5 | 64 | 64 |
-| Honda_City_6 | 17 | 17 |
-| Honda_Civic_10 | 53 | 53 |
-| Honda_Civic_5_6 | 29 | 29 |
-| Honda_Civic_7 | 34 | 34 |
-| Honda_Civic_8 | 53 | 52 |
-| Honda_Civic_9 | 53 | 54 |
-| Honda_Fit | 17 | 17 |
-| Honda_N-Box | 17 | 17 |
-| Honda_N-Wagon | 16 | 16 |
-| Honda_Vezel | 29 | 29 |
-| Hyundai_Tucson | 17 | 17 |
-| Karachi_Bus | 20 | 20 |
-| Kia_Picanto | 16 | 16 |
-| Kia_Sportage | 18 | 18 |
-| Lexus | 17 | 17 |
-| Mazda_Carol | 18 | 18 |
-| Mercedes | 19 | 19 |
-| Mitsubish_Pajero | 25 | 25 |
-| Mitsubish_eK | 19 | 19 |
-| Mitsubishi_Lancer | 23 | 23 |
-| Nissan_Dayz | 17 | 17 |
-| Nissan_Juke | 16 | 16 |
-| Nissan_Sunny | 16 | 16 |
-| Oil_Tanker | 40 | 40 |
-| Prince_Pearl | 18 | 18 |
-| Rickshaw | 100 | 100 |
-| Rickshaw_Qingqi | 31 | 31 |
-| Suzuki_APV | 19 | 19 |
-| Suzuki_Alto_5 | 49 | 49 |
-| Suzuki_Alto_6 | 23 | 23 |
-| Suzuki_Alto_7 | 27 | 27 |
-| Suzuki_Alto_8 | 42 | 42 |
-| Suzuki_Baleno_Liana | 24 | 24 |
-| Suzuki_Bolan_Cargo_Van | 175 | 175 |
-| Suzuki_Ciaz | 50 | 50 |
-| Suzuki_Cultus_2 | 99 | 99 |
-| Suzuki_Cultus_4 | 48 | 48 |
-| Suzuki_Every | 27 | 27 |
-| Suzuki_FX | 175 | 175 |
-| Suzuki_Hustler | 27 | 27 |
-| Suzuki_Khyber | 24 | 24 |
-| Suzuki_Margalla | 22 | 22 |
-| Suzuki_Mehran | 935 | 935 |
-| Suzuki_Potohar_Jimny | 47 | 47 |
-| Suzuki_Ravi_Pickup | 281 | 281 |
-| Suzuki_Swift_2 | 55 | 55 |
-| Suzuki_Vitara | 18 | 18 |
-| Suzuki_WagonR | 73 | 73 |
-| Toyota_Aqua | 21 | 21 |
-| Toyota_Axio | 78 | 78 |
-| Toyota_Camry | 17 | 17 |
-| Toyota_Corolla_10 | 220 | 220 |
-| Toyota_Corolla_11 | 106 | 106 |
-| Toyota_Corolla_6 | 21 | 21 |
-| Toyota_Corolla_7 | 51 | 51 |
-| Toyota_Corolla_9 | 16 | 16 |
-| Toyota_Fielder | 16 | 16 |
-| Toyota_Fortuner | 16 | 16 |
-| Toyota_Hilux | 76 | 76 |
-| Toyota_Land_Cruiser_VX_GX-R | 66 | 66 |
-| Toyota_Passo | 52 | 52 |
-| Toyota_Premio | 25 | 25 |
-| Toyota_Prius | 21 | 21 |
-| Toyota_Vitz | 75 | 75 |
-| Tractor | 22 | 22 |
-| Tractor_Bowser | 16 | 16 |
-| United_Bravo | 16 | 16 |
-| Wagon_Minibus | 588 | 588 |
-| Water_Tanker | 16 | 16 |
+| Class | Train | Valid | Test | Total |
+|---|---:|---:|---:|---:|
+| 2-Axel_Truck | 3112 | 173 | 173 | 3458 |
+| 3-Axel_Truck | 4282 | 238 | 238 | 4758 |
+| Articulated_Truck | 926 | 52 | 52 | 1030 |
+| Audi | 326 | 17 | 17 | 360 |
+| BMW | 300 | 17 | 17 | 334 |
+| Bicycle | 313 | 17 | 17 | 347 |
+| Bike | 5277 | 294 | 294 | 5865 |
+| Bike-Heavy | 372 | 20 | 20 | 412 |
+| Bus | 8065 | 447 | 447 | 8959 |
+| Coaster_Bus | 1420 | 78 | 78 | 1576 |
+| DFSK_Glory | 294 | 16 | 16 | 326 |
+| Daewoo_Racer | 386 | 22 | 22 | 430 |
+| Daihatsu_Charade | 937 | 51 | 51 | 1039 |
+| Daihatsu_Cuore | 667 | 36 | 36 | 739 |
+| Daihatsu_Hijet | 304 | 16 | 16 | 336 |
+| Daihatsu_Mira | 673 | 37 | 37 | 747 |
+| Daihatsu_Move | 310 | 16 | 16 | 342 |
+| Donkey_Cart | 311 | 17 | 17 | 345 |
+| FAW_V2 | 359 | 18 | 18 | 395 |
+| Honda_Accord | 712 | 39 | 39 | 790 |
+| Honda_BR-V_5 | 513 | 29 | 29 | 571 |
+| Honda_CR-V | 300 | 17 | 17 | 334 |
+| Honda_City_3 | 808 | 45 | 45 | 898 |
+| Honda_City_4 | 518 | 28 | 28 | 574 |
+| Honda_City_5 | 1154 | 64 | 64 | 1282 |
+| Honda_City_6 | 297 | 17 | 17 | 331 |
+| Honda_Civic_10 | 941 | 53 | 53 | 1047 |
+| Honda_Civic_5_6 | 518 | 29 | 29 | 576 |
+| Honda_Civic_7 | 624 | 34 | 34 | 692 |
+| Honda_Civic_8 | 975 | 53 | 52 | 1080 |
+| Honda_Civic_9 | 960 | 53 | 54 | 1067 |
+| Honda_Fit | 328 | 17 | 17 | 362 |
+| Honda_N-Box | 306 | 17 | 17 | 340 |
+| Honda_N-Wagon | 299 | 16 | 16 | 331 |
+| Honda_Vezel | 511 | 29 | 29 | 569 |
+| Hyundai_Tucson | 317 | 17 | 17 | 351 |
+| Karachi_Bus | 365 | 20 | 20 | 405 |
+| Kia_Picanto | 309 | 16 | 16 | 341 |
+| Kia_Sportage | 368 | 18 | 18 | 404 |
+| Lexus | 314 | 17 | 17 | 348 |
+| Mazda_Carol | 328 | 18 | 18 | 364 |
+| Mercedes | 394 | 19 | 19 | 432 |
+| Mitsubish_Pajero | 457 | 25 | 25 | 507 |
+| Mitsubish_eK | 350 | 19 | 19 | 388 |
+| Mitsubishi_Lancer | 442 | 23 | 23 | 488 |
+| Nissan_Dayz | 329 | 17 | 17 | 363 |
+| Nissan_Juke | 294 | 16 | 16 | 326 |
+| Nissan_Sunny | 335 | 16 | 16 | 367 |
+| Oil_Tanker | 741 | 40 | 40 | 821 |
+| Prince_Pearl | 333 | 18 | 18 | 369 |
+| Rickshaw | 1794 | 100 | 100 | 1994 |
+| Rickshaw_Qingqi | 567 | 31 | 31 | 629 |
+| Suzuki_APV | 375 | 19 | 19 | 413 |
+| Suzuki_Alto_5 | 869 | 49 | 49 | 967 |
+| Suzuki_Alto_6 | 414 | 23 | 23 | 460 |
+| Suzuki_Alto_7 | 507 | 27 | 27 | 561 |
+| Suzuki_Alto_8 | 777 | 42 | 42 | 861 |
+| Suzuki_Baleno_Liana | 456 | 24 | 24 | 504 |
+| Suzuki_Bolan_Cargo_Van | 3168 | 175 | 175 | 3518 |
+| Suzuki_Ciaz | 933 | 50 | 50 | 1033 |
+| Suzuki_Cultus_2 | 1778 | 99 | 99 | 1976 |
+| Suzuki_Cultus_4 | 865 | 48 | 48 | 961 |
+| Suzuki_Every | 494 | 27 | 27 | 548 |
+| Suzuki_FX | 3162 | 175 | 175 | 3512 |
+| Suzuki_Hustler | 498 | 27 | 27 | 552 |
+| Suzuki_Khyber | 463 | 24 | 24 | 511 |
+| Suzuki_Margalla | 396 | 22 | 22 | 440 |
+| Suzuki_Mehran | 16821 | 935 | 935 | 18691 |
+| Suzuki_Potohar_Jimny | 841 | 47 | 47 | 935 |
+| Suzuki_Ravi_Pickup | 5047 | 281 | 281 | 5609 |
+| Suzuki_Swift_2 | 1000 | 55 | 55 | 1110 |
+| Suzuki_Vitara | 321 | 18 | 18 | 357 |
+| Suzuki_WagonR | 1313 | 73 | 73 | 1459 |
+| Toyota_Aqua | 400 | 21 | 21 | 442 |
+| Toyota_Axio | 1401 | 78 | 78 | 1557 |
+| Toyota_Camry | 303 | 17 | 17 | 337 |
+| Toyota_Corolla_10 | 3979 | 220 | 220 | 4419 |
+| Toyota_Corolla_11 | 1928 | 106 | 106 | 2140 |
+| Toyota_Corolla_6 | 404 | 21 | 21 | 446 |
+| Toyota_Corolla_7 | 936 | 51 | 51 | 1038 |
+| Toyota_Corolla_9 | 309 | 16 | 16 | 341 |
+| Toyota_Fielder | 297 | 16 | 16 | 329 |
+| Toyota_Fortuner | 324 | 16 | 16 | 356 |
+| Toyota_Hilux | 1389 | 76 | 76 | 1541 |
+| Toyota_Land_Cruiser_VX_GX-R | 1209 | 66 | 66 | 1341 |
+| Toyota_Passo | 926 | 52 | 52 | 1030 |
+| Toyota_Premio | 450 | 25 | 25 | 500 |
+| Toyota_Prius | 404 | 21 | 21 | 446 |
+| Toyota_Vitz | 1353 | 75 | 75 | 1503 |
+| Tractor | 415 | 22 | 22 | 459 |
+| Tractor_Bowser | 313 | 16 | 16 | 345 |
+| United_Bravo | 291 | 16 | 16 | 323 |
+| Wagon_Minibus | 10578 | 588 | 588 | 11754 |
+| Water_Tanker | 304 | 16 | 16 | 336 |
 
-Total verified so far: Valid 6327, Test 6327.
+| **Total** | **114846** | **6327** | **6327** | **127500** |
 
-Class names are folder names in the dataset, e.g. `Honda_City_5` = Honda City, 5th generation.
+Note: the paper reports 129,000 images; the zips as supplied contain 127,500 images (114,846 Train + 6,327 Valid + 6,327 Test).
