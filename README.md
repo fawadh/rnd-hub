@@ -10,6 +10,8 @@ This repository is the home page for the **Pakistani Cars** dataset. The dataset
 
 **Download the dataset on Kaggle:** https://www.kaggle.com/datasets/fhsabf/pakistani-cars-dataset
 
+**Dataset DOI:** https://doi.org/10.34740/kaggle/dsv/23034981
+
 ## About
 
 The Pakistani Cars dataset was created for view-independent vehicle make and model recognition, including cars seen in Pakistani traffic. Images were collected from internet listings and Pakistani overhead traffic videos at different locations, then cleaned and cropped.
@@ -133,6 +135,19 @@ The paper itself is open access under CC BY; the dataset licence above is the on
 ```
 
 Also in [`CITATION.bib`](CITATION.bib).
+
+Cite the dataset itself with its Kaggle DOI:
+
+```bibtex
+@misc{hayee2026pakistani,
+  title     = {Pakistani Cars Dataset},
+  author    = {Hayee, Sobia and Hussain, Fawad and Yousaf, Muhammad Haroon},
+  year      = {2026},
+  publisher = {Kaggle},
+  doi       = {10.34740/kaggle/dsv/23034981},
+  url       = {https://doi.org/10.34740/kaggle/dsv/23034981}
+}
+```
 
 ## Contact
 
