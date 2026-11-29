@@ -10,7 +10,7 @@ This repository is the home page for the **Pakistani Cars** dataset. The dataset
 
 **Download the dataset on Kaggle:** https://www.kaggle.com/datasets/fhsabf/pakistani-cars-dataset
 
-**Dataset DOI:** https://doi.org/10.34740/kaggle/dsv/23034981
+**Dataset DOI:** https://doi.org/10.34740/kaggle/dsv/23059065
 
 ## About
 
@@ -29,6 +29,14 @@ The related research is:
 Authors: Sobia Hayee, Fawad Hussain, Muhammad Haroon Yousaf — Department of Computer Engineering, University of Engineering & Technology, Taxila, Pakistan; SWARM Robotics Lab, National Center of Robotics & Automation (NCRA).
 
 In the paper, ResNet50 and ResNet152 both reached **90% accuracy** on this dataset, and VGG-16 reached 70.8%.
+
+The benchmark dataset paper is:
+
+> Hayee, S.; Hussain, F.; Yousaf, M.H.; Yasir, M.; Ahmad, S.; Viriri, S. A benchmark dataset and methodology for fine grained vehicle make and model classification. *Frontiers in Computer Science* **2025**, *7*, 1561899. https://doi.org/10.3389/fcomp.2025.1561899
+
+Authors: Sobia Hayee, Fawad Hussain, Muhammad Haroon Yousaf, Muhammad Yasir, Shahzor Ahmad and Serestina Viriri — UET Taxila; SWARM Robotics Lab, NCRA; Lahore Leads University; Synapsify, Islamabad; University of KwaZulu-Natal, South Africa.
+
+In that paper, EfficientNet reached **97.3% accuracy** and the Vision Transformer **98.5%** on this dataset.
 
 ## Dataset splits — as published, unchanged
 
@@ -80,7 +88,7 @@ index = pd.read_csv("image_index.csv")
 print(index["class"].value_counts().head())
 ```
 
-Note: the paper reports 129,000 images; the zips as supplied contain 127,500 (114,846 Train + 6,327 Valid + 6,327 Test).
+Note: both papers report 129,000 images; the zips as supplied contain 127,500 (114,846 Train + 6,327 Valid + 6,327 Test). The 2025 paper's tables explain the difference: 127,500 images come from the four annotation iterations, plus 1,500 images from the final 10-second test sequences.
 
 ## Download
 
@@ -151,6 +159,19 @@ The paper itself is open access under CC BY; the dataset licence above is the on
 }
 ```
 
+```bibtex
+@article{hayee2025benchmark,
+  title   = {A benchmark dataset and methodology for fine grained vehicle make and model classification},
+  author  = {Hayee, Sobia and Hussain, Fawad and Yousaf, Muhammad Haroon and Yasir, Muhammad and Ahmad, Shahzor and Viriri, Serestina},
+  journal = {Frontiers in Computer Science},
+  volume  = {7},
+  pages   = {1561899},
+  year    = {2025},
+  doi     = {10.3389/fcomp.2025.1561899},
+  url     = {https://doi.org/10.3389/fcomp.2025.1561899}
+}
+```
+
 Also in [`CITATION.bib`](CITATION.bib).
 
 Cite the dataset itself with its Kaggle DOI:
@@ -158,11 +179,11 @@ Cite the dataset itself with its Kaggle DOI:
 ```bibtex
 @misc{hayee2026pakistani,
   title     = {Pakistani Cars Dataset},
-  author    = {Hayee, Sobia and Hussain, Fawad and Yousaf, Muhammad Haroon},
+  author    = {Hayee, Sobia and Hussain, Fawad and Yousaf, Muhammad Haroon and Yasir, Muhammad and Ahmad, Shahzor and Viriri, Serestina},
   year      = {2026},
   publisher = {Kaggle},
-  doi       = {10.34740/kaggle/dsv/23034981},
-  url       = {https://doi.org/10.34740/kaggle/dsv/23034981}
+  doi       = {10.34740/kaggle/dsv/23059065},
+  url       = {https://doi.org/10.34740/kaggle/dsv/23059065}
 }
 ```
 
@@ -177,3 +198,5 @@ Questions about access or commercial use: please contact the authors above.
 ## Acknowledgements
 
 Funded in part by HEC Pakistan / NCRA grant DF-1009-31, as noted in the paper.
+
+This work was partially supported by the Higher Education Commission (HEC) Technology Development Fund (TDF) grant TDF03-219 for Dr. Shahzor Ahmad when he was an Assistant Professor at the National University of Sciences and Technology, Pakistan.
