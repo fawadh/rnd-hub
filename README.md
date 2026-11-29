@@ -22,21 +22,25 @@ The Pakistani Cars dataset was created for view-independent vehicle make and mod
 - Includes **occluded images, partial views and overhead camera views under low illumination**
 - Format: **JPG**, one folder per class
 
-The related research is:
+### Related research
 
-> Hayee, S.; Hussain, F.; Yousaf, M.H. A Novel FDLSR-Based Technique for View-Independent Vehicle Make and Model Recognition. *Sensors* **2023**, *23*, 7920. https://doi.org/10.3390/s23187920
+Two papers use this dataset:
 
-Authors: Sobia Hayee, Fawad Hussain, Muhammad Haroon Yousaf — Department of Computer Engineering, University of Engineering & Technology, Taxila, Pakistan; SWARM Robotics Lab, National Center of Robotics & Automation (NCRA).
-
-In the paper, ResNet50 and ResNet152 both reached **90% accuracy** on this dataset, and VGG-16 reached 70.8%.
-
-The benchmark dataset paper is:
+**1. The benchmark dataset paper:**
 
 > Hayee, S.; Hussain, F.; Yousaf, M.H.; Yasir, M.; Ahmad, S.; Viriri, S. A benchmark dataset and methodology for fine grained vehicle make and model classification. *Frontiers in Computer Science* **2025**, *7*, 1561899. https://doi.org/10.3389/fcomp.2025.1561899
 
 Authors: Sobia Hayee, Fawad Hussain, Muhammad Haroon Yousaf, Muhammad Yasir, Shahzor Ahmad and Serestina Viriri — UET Taxila; SWARM Robotics Lab, NCRA; Lahore Leads University; Synapsify, Islamabad; University of KwaZulu-Natal, South Africa.
 
 In that paper, EfficientNet reached **97.3% accuracy** and the Vision Transformer **98.5%** on this dataset.
+
+**2. The FDLSR method paper:**
+
+> Hayee, S.; Hussain, F.; Yousaf, M.H. A Novel FDLSR-Based Technique for View-Independent Vehicle Make and Model Recognition. *Sensors* **2023**, *23*, 7920. https://doi.org/10.3390/s23187920
+
+Authors: Sobia Hayee, Fawad Hussain, Muhammad Haroon Yousaf — Department of Computer Engineering, University of Engineering & Technology, Taxila, Pakistan; SWARM Robotics Lab, National Center of Robotics & Automation (NCRA).
+
+In the paper, ResNet50 and ResNet152 both reached **90% accuracy** on this dataset, and VGG-16 reached 70.8%.
 
 ## Dataset splits — as published, unchanged
 
