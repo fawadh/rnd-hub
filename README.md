@@ -63,6 +63,23 @@ Test/
 
 The dataset is used exactly as supplied — Train / Valid / Test as above, no re-splitting.
 
+### Image index (Version 2)
+
+Version 2 adds `image_index.csv` at the dataset root — a machine-readable index of all 127,500 images, one row per image:
+
+| Column | Meaning |
+|---|---|
+| `split` | Train, Valid or Test |
+| `class` | Make/model/generation, e.g. `Honda_City_5` |
+| `path` | The image's path in the dataset, e.g. `Train/Train/Honda_City_5/img1.jpg` |
+
+```python
+import pandas as pd
+
+index = pd.read_csv("image_index.csv")
+print(index["class"].value_counts().head())
+```
+
 Note: the paper reports 129,000 images; the zips as supplied contain 127,500 (114,846 Train + 6,327 Valid + 6,327 Test).
 
 ## Download
